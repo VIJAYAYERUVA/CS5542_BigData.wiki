@@ -1,10 +1,10 @@
 **Big Data Analytics and Apps Lab Assignmenet1 wiki**
 
-I. Software Architecture Diagram for chimpanzee monitoring problem: [Diagram](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-classD-image.jpg)
+I. a. Software Architecture Diagram for chimpanzee monitoring problem: [Diagram](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-classD-image.jpg)
 
-Design workflow for chimpanzee monitoring problem: [workflow](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-classD-image.jpg)
+b. Design workflow for chimpanzee monitoring problem: [Workflow](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-classD-image.jpg)
 
-[Pseudo code codument](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Graph.jpg)
+c. Pseudocode for the Odd Man Out: [Pseudo code codument](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Graph.jpg)
 
 II. GitHub Account: 
 
