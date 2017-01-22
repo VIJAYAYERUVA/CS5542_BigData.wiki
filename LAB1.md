@@ -4,6 +4,8 @@ I. Software Architecture Diagram for chimpanzee monitoring problem: [Diagram](ht
 
 Design workflow for chimpanzee monitoring problem: [workflow](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-classD-image.jpg)
 
+[Pseudo code codument](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Graph.jpg)
+
 II. GitHub Account: 
 
 * [Account with two folders](https://github.com/VIJAYAYERUVA/5542_BigData)
@@ -11,8 +13,8 @@ II. GitHub Account:
 
 III. ZenHub Tool Account:
 
-* [Board](https://github.com/VIJAYAYERUVA/5551_ASE#boards?repos=79676034)
-* [3Iterations](https://github.com/VIJAYAYERUVA/5551_ASE/milestones)
-* [5 Tasks](https://github.com/VIJAYAYERUVA/5551_ASE/issues)
-* [Analytics Graph](https://github.com/VIJAYAYERUVA/5551_ASE/issues)
+* [Board](https://github.com/VIJAYAYERUVA/5542_BigData#boards?repos=79601166)
+* [3Iterations](https://github.com/VIJAYAYERUVA/5542_BigData/milestones)
+* [5 Tasks](https://github.com/VIJAYAYERUVA/5542_BigData/issues)
+* [Analytics Graph](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB1/CS5542-Lab1-Graph.jpg)
 
