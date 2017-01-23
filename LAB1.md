@@ -5,12 +5,12 @@ a. Software Architecture Diagram for chimpanzee monitoring problem: [Diagram](ht
 
 b. Design workflow for chimpanzee monitoring problem: [Workflow](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-classD-image.jpg)
 
-c. Pseudocode for the Odd Man Out: [Pseudo code codument](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Graph.jpg)
+c. Pseudocode for the Odd Man Out: [Pseudo code codument](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB1/CS5542-Lab1-Pseudocode.txt)
 
 II. GitHub Account: 
 
 * [Account with two folders](https://github.com/VIJAYAYERUVA/5542_BigData)
-* [Pseudo code codument](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB1/CS5551-Lab1-Graph.jpg)
+* [Pseudo code codument](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB1/CS5542-Lab1-Pseudocode.txt)
 
 III. ZenHub Tool Account:
 
