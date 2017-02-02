@@ -5,4 +5,4 @@ Big Data Analytics and Apps Lab Assignmenet2 wiki
 
 2. Map reduce diagram: 
 
-![MPD](d)
+![MPD](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB2/Mapreducediagram.jpg)
