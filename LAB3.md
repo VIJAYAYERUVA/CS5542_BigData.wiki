@@ -49,9 +49,11 @@ Big Data Analytics and Apps Lab Assignmenet3 wiki
 
 ![KF](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Sourcecode/LAB3/VideoAnnotation/output/mainframes/0_0.6956168831168831.jpg)
 
-![GA](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_Annotations.jpg)
+![A](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_Annotations.jpg)
+![S](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_Summary.jpg)
+
 [Annotations Image](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_OP_Annotations.jpg)
 ![Annotations Image](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_OP_Annotations.jpg)
-![Summary Image](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_OP_Summary.jpg)
+[Summary Image](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_OP_Summary.jpg)
 ![Summary Image](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB3/VA_OP_Summary.jpg)
 
