@@ -13,7 +13,7 @@ Big Data Analytics and Apps Lab Assignmenet3 wiki
 
 ### Source code:
 ### Input: Number of Clusters: 2 Number of Iterations: 20
-### Output:
+### Output: Sum of Squared Errors = 17.37333333333325
 
 # 3. Video Annotation:
 
