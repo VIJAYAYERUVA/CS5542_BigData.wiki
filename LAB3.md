@@ -1,4 +1,4 @@
-Big Data Analytics and Apps Lab Assignmenet3 wiki
+Big Data Analytics and Apps Lab Assignment3 wiki
 
 # 1. Linear Regression model:
 
