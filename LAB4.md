@@ -4,9 +4,11 @@ Big Data Analytics and Apps Lab Assignment4 wiki
 
 _**Description of dataset:**_
 
-Trained the model with the different types of flower images and validated the model with 25% test data. This model can be useful for botany research to tag the different flower images 
+Trained the model with the different types of flower images and validated the model with 25% test data. This model can be useful for botany research to tag the different flower images.
 
-Source code:[Sourcecode](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB4)
+Image classification used to tag the images based on trained data when working with large image data sets
+
+### Source code:[Sourcecode](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB4)
 
 ### Input: Training Data: 75% Testing Data: 25%
 ![Input](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB4/TestandTrainData.jpg)
