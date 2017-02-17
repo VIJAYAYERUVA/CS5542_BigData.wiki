@@ -2,15 +2,16 @@
 
 Spark Programming for image classification
 
-Source code: Sourcecode
+Source code:[Sourcecode](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB4)
 
-Input: Training Data: 75% Testing Data: 25%
+### Input: Training Data: 75% Testing Data: 25%
+![Input](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB4/TestandTrainData.jpg)
 
-### Input
-
-### Output:
+### Output: Model
+![Output](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB4/Model.jpg)
 
 ### Accuracy and Confusion Matrix:
+![CM](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB4/CM.jpg)
 
  |=================== accuracy ==========================
 0.1111111111111111
