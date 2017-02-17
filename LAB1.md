@@ -1,4 +1,4 @@
-**Big Data Analytics and Apps Lab Assignmenet1 wiki**
+**Big Data Analytics and Apps Lab Assignment1 wiki**
 
 I. 
 a. Software Architecture Diagram/Design workflow for chimpanzee monitoring problem: [Diagram/Workflow](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB1/CS5542-2017-PS1-image.jpg)
