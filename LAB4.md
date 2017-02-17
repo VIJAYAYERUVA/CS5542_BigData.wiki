@@ -1,6 +1,10 @@
 **Big Data Analytics and Apps Lab Assignment4 wiki**
 
-Spark Programming for image classification
+_**Spark Programming for image classification**_
+
+Description of dataset:
+
+Trained the model with the different types of flower images and validated the model with 25% test data
 
 Source code:[Sourcecode](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB4)
 
