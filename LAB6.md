@@ -4,26 +4,38 @@ Big Data Analytics and Apps Lab Assignment6 wiki
 
 Source code1: [Source Code for Feature Extraction ](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB6/FeatureExtraction)
 
-Source code2: [Source Code for Image Clasification ](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB6/ImageClassification)
+Source code2: [Source Code for Image Classification ](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB6/ImageClassification)
 
 
 ### IN PUT: Input for Feature Extraction
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/1.Inputforfeatureextraction.jpg)
 
-### OUT PUT:
+### OUTPUT: Output of the Feature Extraction
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/2.Outputforfeatureextraction.jpg)
 
+### Train Data
+
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/3.TraindatafromFeatureExtraction.jpg)
+
+### Test Data
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/4.SomeTestData.jpg)
 
+### Image Classification with Decision Tree
+
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/5.ICwithDT.jpg)
+
+### Accuracy and Confusion Matrix with Decision Tree
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/6.AandCMwithDT.jpg)
 
+### Image Classification with Random Forest
+
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/7.ICwithRF.jpg)
+
+### Accuracy and Confusion Matrix with Random Forest
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/8.AandCMwithRF.jpg)
 
