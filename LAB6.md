@@ -27,7 +27,7 @@ Source code2: [Source Code for Image Classification ](https://github.com/VIJAYAY
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/5.ICwithDT.jpg)
 
-### Accuracy and Confusion Matrix with Decision Tree
+### Accuracy (0.3333333333333333) and Confusion Matrix with Decision Tree
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/6.AandCMwithDT.jpg)
 
@@ -35,7 +35,7 @@ Source code2: [Source Code for Image Classification ](https://github.com/VIJAYAY
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/7.ICwithRF.jpg)
 
-### Accuracy and Confusion Matrix with Random Forest
+### Accuracy (0.3333333333333333) and Confusion Matrix with Random Forest
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB6/1/8.AandCMwithRF.jpg)
 
