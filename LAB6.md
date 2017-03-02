@@ -41,7 +41,7 @@ Source code2: [Source Code for Image Classification ](https://github.com/VIJAYAY
 
 # 2. Android Application using Spark API/Clarifai API
 
-## a. Android application for Image classification (fuzzy) and object detection through the Spark API
+## a. Object detection through the Spark API
 
 ### Source code:[Source Code for Spark API ](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB5/SparkAPI)
 
