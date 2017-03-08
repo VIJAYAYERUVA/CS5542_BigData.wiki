@@ -2,11 +2,11 @@ Big Data Analytics and Apps Lab Assignment7 wiki
 
 ## 1. TensorFlow Programming
 
-**Source code: [Source Code](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Sourcecode/LAB6/vrview-master.zip)**
+**Source code: [Source Code](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB7/TensorflowHelloWorld)**
 
 ### Implementation
 
-![1](https://github.com/VIJAYAYERUVA/5551_ASE/blob/master/Documentation/LAB6/1.png)
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB7/TensorFlow_program.JPG)
 
 ## 2. Cardboard App: 360 Video Viewer
 
