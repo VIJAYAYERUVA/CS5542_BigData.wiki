@@ -6,6 +6,10 @@ Big Data Analytics and Apps Lab Assignment7 wiki
 
 ### Implementation
 
+Training cost= 0.000473924 W= 1.9936 b= 3.99833 
+Testing cost= 9.41948e-06
+Absolute mean square loss difference: 0.000464504
+
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB7/TensorFlow_program.JPG)
 
 ## 2. Cardboard App: 360 Video Viewer
