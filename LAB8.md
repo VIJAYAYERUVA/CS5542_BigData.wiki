@@ -12,32 +12,12 @@ Big Data Analytics and Apps Lab Assignment8 wiki
 
 ## Accuracy: 90.78 %
 
-W:0
-b:0
-W:0
-b:0
-[array([[ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       ..., 
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.]], dtype=float32), array([-0.11928828,  0.35533214, -0.07174465, -0.11989608,  0.14309907,
-        0.36301985,  0.03497842,  0.29738861, -0.73434442, -0.14854424], dtype=float32), array([[ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       ..., 
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.],
-       [ 0.,  0.,  0., ...,  0.,  0.,  0.]], dtype=float32), array([-0.11928828,  0.35533214, -0.07174465, -0.11989608,  0.14309907,
-        0.36301985,  0.03497842,  0.29738861, -0.73434442, -0.14854424], dtype=float32)]
-0.9062
-
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Accuracy.JPG)
 
 **b. Visualizations(Tensor Board): training and testing both.**
 
 **SCALARS**
+
 **cross_entropy**
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/1.JPG)
