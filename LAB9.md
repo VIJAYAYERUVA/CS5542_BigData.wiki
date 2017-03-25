@@ -40,19 +40,5 @@ Time: 180738
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/6.JPG)
 
-**HISTOGRAMS**
-
-**bias**
-
-![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/7.JPG)
-
-**max_weight**
-
-![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/9.JPG)
-
-**weights**
-
-![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/10.JPG)
-
 # 2. Develop a Web-based Application for Visual Question Answering
 
