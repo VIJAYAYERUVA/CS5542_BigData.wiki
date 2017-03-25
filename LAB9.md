@@ -24,29 +24,13 @@ Time: 180738
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/4.JPG)
 
-**[LogFile](1111)**
+**[LogFile](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Sourcecode/LAB9/events.out.tfevents.1490404833.VIJAYA-VirtualBox)**
 
-**c. Visualizations (Tensor Board): training, loss, weights etc.**
-
-**SCALARS**
-
-**cross_entropy**
-
-![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/1.JPG)
-
-**GRAPHS**
-
-![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/2.JPG)
-
-**DISTRIBUTIONS**
+**c. Visualizations (Tensor Board):**
 
 **bias**
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/3.JPG)
-
-**cross_hist**
-
-![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/4.JPG)
 
 **max_weight**
 
@@ -61,10 +45,6 @@ Time: 180738
 **bias**
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/7.JPG)
-
-**cross_hist**
-
-![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB8/Visualizations/8.JPG)
 
 **max_weight**
 
