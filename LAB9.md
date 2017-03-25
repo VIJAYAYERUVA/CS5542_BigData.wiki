@@ -20,6 +20,8 @@ Time: 180738
 
 ![1](4.png)
 
+**[LogFile](1111)**
+
 **c. Visualizations (Tensor Board): training, loss, weights etc.**
 
 **Description of the dataset**
