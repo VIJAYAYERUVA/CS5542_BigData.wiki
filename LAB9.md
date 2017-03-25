@@ -6,15 +6,15 @@ CIFAR-10 classification is a common benchmark problem in machine learning. The p
 
 # 1. TensorFlow Programming:
 
-**Source code:** [Source Code](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB8)
+**Source code:** [Source Code](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB9/cifar10)
 
 **a. Implement a CNN model for image classification**
 
-![1](1.png)
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/1.JPG)
 
-![1](1.png)
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/2.JPG)
 
-![1](1.png)
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/3.JPG)
 
 **b. Report accuracy and time to build the CNN model**
 
@@ -22,7 +22,7 @@ Accuracy: 94.43 %
 
 Time: 180738
 
-![1](4.png)
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/4.JPG)
 
 **[LogFile](1111)**
 
