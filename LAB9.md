@@ -43,3 +43,12 @@ Time: 180738
 # 2. Develop a Web-based Application for Visual Question Answering
 
 **Source code:** [Source Code](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Sourcecode/LAB9/Conversation-Client.zip)
+
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Heroku%20Deployment.jpg)
+
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Simulator.jpg)
+
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Index%20Page.jpg)
+
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Home%20Page.jpg)
+
