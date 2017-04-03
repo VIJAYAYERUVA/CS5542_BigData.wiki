@@ -10,7 +10,7 @@ Big Data Analytics and Apps Lab Assignment10 wiki
 
 **Report accuracy**
 
-Accuracy: 94.43 %
+Accuracy: %
 
 **[LogFile](URL)**
 
