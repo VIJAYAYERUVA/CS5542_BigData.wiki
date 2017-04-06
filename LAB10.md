@@ -16,7 +16,7 @@ Accuracy: 80.2%
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB10/1/2.JPG)
 
-**[LogFile](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Documentation/LAB10/Log)**
+**Log File:** [LogFile](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Documentation/LAB10/Log)
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB10/1/3.JPG)
 
