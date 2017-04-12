@@ -4,7 +4,7 @@ Big Data Analytics and Apps Lab Assignment11 wiki
 
 **Source code:** [Source Code](https://github.com/VIJAYAYERUVA/5542_BigData/tree/master/Sourcecode/LAB11)
 
-**Dataset:** Model was trained based on the flickr8k dataset. For Testing used three images which are having independent context
+**Dataset:** Model was trained based on the flickr8k dataset. Used three images for testing which are independent of context
 
 ### a. Generate captions for your own dataset that is not covered in class tutorial using the model provided.
 
@@ -16,7 +16,7 @@ Big Data Analytics and Apps Lab Assignment11 wiki
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB11/3.JPG)
 
-### b. Generate 4 captions for each image. (Beam Search k=4)
+### b. Generate 5 captions for each image. (Beam size=5)
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB11/4.JPG)
 
