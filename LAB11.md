@@ -22,8 +22,14 @@ Big Data Analytics and Apps Lab Assignment11 wiki
 
 ![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB11/5.JPG)
 
-# 2. Web-based Q and A
+# 2. Develop a Web-based Application for Visual Question Answering
 
-### a. Develop a web-based question and answering system similar to that covered in class.
+**Source code:** [Source Code](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Sourcecode/LAB9/Conversation-Client.zip)
 
-### b. Develop Q & A that is related to your project.
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Heroku%20Deployment.jpg)
+
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Simulator.jpg)
+
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Index%20Page.jpg)
+
+![1](https://github.com/VIJAYAYERUVA/5542_BigData/blob/master/Documentation/LAB9/Home%20Page.jpg)
